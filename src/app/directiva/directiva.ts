@@ -1,14 +1,14 @@
-import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
-import { BrowserModule } from '@angular/platform-browser';
-import { RouterLink, RouterOutlet } from '@angular/router';
+// Importa RouterOutlet y RouterLink
+import { RouterOutlet, RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-directiva',
   standalone: true,
-  imports: [RouterOutlet],
+  // Añade RouterOutlet y RouterLink a los imports
+  imports: [RouterOutlet, RouterLink],
   templateUrl: './directiva.html',
-  styleUrl: './directiva.css'
+  styleUrl: './directiva.css' // Asumo que tienes un archivo CSS aquí
 })
 export class DirectivaComponent {
 
